@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "bingo",
+  "version": "${version}",
+  "name": "Bingo con amigos",
+  "description": "Bingo de objetos, logros y mobs. Solo lo necesita el anfitrion.",
+  "environment": "*",
+  "entrypoints": { "main": ["bingo.BingoMod"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
